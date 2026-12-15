@@ -3,7 +3,7 @@
  "kind": "analyst-hall-of-fame",
  "app": "Market Intelligence",
  "generated_by": "sync_hall_of_fame.py · 미니앱 e6d5b033-d8de-42d9-8a60-e11f3958d2d0",
- "generated_at": "2026-12-15 02:49:30",
+ "generated_at": "2026-12-15 18:19:20",
  "window": {
   "start": "2026-07-18",
   "end": "2026-11-15",
@@ -6672,6 +6672,6 @@
   "evaluated": 0,
   "pending": 0,
   "rounds": 1,
-  "seconds": 0.0
+  "seconds": 0.2
  }
 }
