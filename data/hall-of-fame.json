@@ -3,24 +3,24 @@
  "kind": "analyst-hall-of-fame",
  "app": "Market Intelligence",
  "generated_by": "sync_hall_of_fame.py · 미니앱 e6d5b033-d8de-42d9-8a60-e11f3958d2d0",
- "generated_at": "2026-12-17 18:17:59",
+ "generated_at": "2026-12-18 18:16:32",
  "window": {
-  "start": "2026-07-20",
-  "end": "2026-11-17",
+  "start": "2026-07-21",
+  "end": "2026-11-18",
   "months": 4,
   "lookback_days": 30,
   "label": "발표 후 30일 이상 경과(최근 4개월) 리포트"
  },
  "stats": {
-  "reports_in_window": 1608,
-  "reports_evaluated": 1604,
+  "reports_in_window": 1594,
+  "reports_evaluated": 1590,
   "analysts": 178,
   "analysts_multi": 148,
   "analysts_listed": 75,
-  "stocks": 338,
+  "stocks": 341,
   "pending": 0
  },
- "evaluated_at": "2026-12-17 18:17:59",
+ "evaluated_at": "2026-12-18 18:16:32",
  "default_min_reports": 2,
  "formula": "종합 점수 = 목표가 도달률 40%(발표 후 최고가 ≥ 목표가) + 평균 최고수익률 30%(+50% 만점) + 평균 현재수익률 30%(+50% 만점). 수익률은 모두 발표일 종가 대비입니다.",
  "formula_items": [
@@ -405,13 +405,13 @@
   {
    "name": "이상헌, 장호",
    "broker": "iM증권",
-   "report_count": 5,
-   "hit_count": 3,
-   "hit_rate": 60.0,
-   "avg_curr_return": 1.77,
-   "avg_peak_return": 33.19,
-   "win_rate": 60.0,
-   "score": 45.0,
+   "report_count": 3,
+   "hit_count": 2,
+   "hit_rate": 66.7,
+   "avg_curr_return": -3.36,
+   "avg_peak_return": 34.82,
+   "win_rate": 33.3,
+   "score": 47.6,
    "best_call": {
     "name": "고영",
     "code": "098460",
@@ -464,36 +464,6 @@
      "peak_return": 28.59,
      "hit": true,
      "base_date": "2026-07-27",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "004800",
-     "name": "효성",
-     "date": "2026-07-20",
-     "target": 185000,
-     "opinion": "Buy",
-     "base": 138700,
-     "peak": 179200,
-     "curr": 150900,
-     "curr_return": 8.8,
-     "peak_return": 29.2,
-     "hit": false,
-     "base_date": "2026-07-20",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "003550",
-     "name": "LG",
-     "date": "2026-07-20",
-     "target": 115000,
-     "opinion": "Buy",
-     "base": 95000,
-     "peak": 125700,
-     "curr": 104600,
-     "curr_return": 10.11,
-     "peak_return": 32.32,
-     "hit": true,
-     "base_date": "2026-07-20",
      "curr_date": "2026-12-07"
     }
    ],
@@ -1100,13 +1070,13 @@
   {
    "name": "박준형",
    "broker": "SK증권",
-   "report_count": 17,
+   "report_count": 16,
    "hit_count": 2,
-   "hit_rate": 11.8,
-   "avg_curr_return": 15.48,
-   "avg_peak_return": 31.82,
+   "hit_rate": 12.5,
+   "avg_curr_return": 14.89,
+   "avg_peak_return": 31.17,
    "win_rate": 100.0,
-   "score": 33.1,
+   "score": 32.6,
    "best_call": {
     "name": "에스엠",
     "code": "041510",
@@ -1694,119 +1664,6 @@
    "rank_any": 24
   },
   {
-   "name": "정경희",
-   "broker": "LS증권",
-   "report_count": 13,
-   "hit_count": 7,
-   "hit_rate": 53.8,
-   "avg_curr_return": -16.84,
-   "avg_peak_return": 13.48,
-   "win_rate": 0.0,
-   "score": 29.6,
-   "best_call": {
-    "name": "엘앤에프",
-    "code": "066970",
-    "report_date": "2026-07-20",
-    "peak_return": 76.56,
-    "curr_return": -15.67,
-    "target": 83000
-   },
-   "reports": [
-    {
-     "code": "003670",
-     "name": "포스코퓨처엠",
-     "date": "2026-11-04",
-     "target": 140000,
-     "opinion": "Hold",
-     "base": 181300,
-     "peak": 193000,
-     "curr": 174500,
-     "curr_return": -3.75,
-     "peak_return": 6.45,
-     "hit": true,
-     "base_date": "2026-11-04",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "373220",
-     "name": "LG에너지솔루션",
-     "date": "2026-11-04",
-     "target": 290000,
-     "opinion": "Hold",
-     "base": 358000,
-     "peak": 359000,
-     "curr": 304500,
-     "curr_return": -14.94,
-     "peak_return": 0.28,
-     "hit": true,
-     "base_date": "2026-11-04",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "003670",
-     "name": "포스코퓨처엠",
-     "date": "2026-10-21",
-     "target": 153000,
-     "opinion": "Hold",
-     "base": 180700,
-     "peak": 193000,
-     "curr": 174500,
-     "curr_return": -3.43,
-     "peak_return": 6.81,
-     "hit": true,
-     "base_date": "2026-10-21",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "456040",
-     "name": "OCI",
-     "date": "2026-10-19",
-     "target": 109000,
-     "opinion": "Buy",
-     "base": 66100,
-     "peak": 66200,
-     "curr": 53900,
-     "curr_return": -18.46,
-     "peak_return": 0.15,
-     "hit": false,
-     "base_date": "2026-10-19",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "051910",
-     "name": "LG화학",
-     "date": "2026-10-19",
-     "target": 287000,
-     "opinion": "Hold",
-     "base": 270000,
-     "peak": 278000,
-     "curr": 225500,
-     "curr_return": -16.48,
-     "peak_return": 2.96,
-     "hit": false,
-     "base_date": "2026-10-19",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "002380",
-     "name": "KCC",
-     "date": "2026-10-16",
-     "target": 548000,
-     "opinion": "Buy",
-     "base": 430000,
-     "peak": 436500,
-     "curr": 411000,
-     "curr_return": -4.42,
-     "peak_return": 1.51,
-     "hit": false,
-     "base_date": "2026-10-16",
-     "curr_date": "2026-12-07"
-    }
-   ],
-   "rank": 16,
-   "rank_any": 25
-  },
-  {
    "name": "정원석, 박정하",
    "broker": "iM증권",
    "report_count": 14,
@@ -1916,121 +1773,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 17,
-   "rank_any": 26
-  },
-  {
-   "name": "정지수,박건영",
-   "broker": "메리츠증권",
-   "report_count": 10,
-   "hit_count": 0,
-   "hit_rate": 0.0,
-   "avg_curr_return": 16.77,
-   "avg_peak_return": 31.61,
-   "win_rate": 60.0,
-   "score": 29.0,
-   "best_call": {
-    "name": "CJ ENM",
-    "code": "035760",
-    "report_date": "2026-07-20",
-    "peak_return": 93.41,
-    "curr_return": 76.43,
-    "target": 70000
-   },
-   "reports": [
-    {
-     "code": "032640",
-     "name": "LG유플러스",
-     "date": "2026-10-12",
-     "target": 18000,
-     "opinion": "Buy",
-     "base": 14470,
-     "peak": 16990,
-     "curr": 15760,
-     "curr_return": 8.91,
-     "peak_return": 17.42,
-     "hit": false,
-     "base_date": "2026-10-12",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "030200",
-     "name": "KT",
-     "date": "2026-10-12",
-     "target": 74000,
-     "opinion": "Buy",
-     "base": 49600,
-     "peak": 53900,
-     "curr": 45350,
-     "curr_return": -8.57,
-     "peak_return": 8.67,
-     "hit": false,
-     "base_date": "2026-10-12",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "017670",
-     "name": "SK텔레콤",
-     "date": "2026-10-12",
-     "target": 115000,
-     "opinion": "Buy",
-     "base": 79300,
-     "peak": 86200,
-     "curr": 72600,
-     "curr_return": -8.45,
-     "peak_return": 8.7,
-     "hit": false,
-     "base_date": "2026-10-12",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "253450",
-     "name": "스튜디오드래곤",
-     "date": "2026-08-11",
-     "target": 43000,
-     "opinion": "Buy",
-     "base": 25400,
-     "peak": 36050,
-     "curr": 30900,
-     "curr_return": 21.65,
-     "peak_return": 41.93,
-     "hit": false,
-     "base_date": "2026-08-11",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "035760",
-     "name": "CJ ENM",
-     "date": "2026-08-11",
-     "target": 62000,
-     "opinion": "Buy",
-     "base": 37200,
-     "peak": 55800,
-     "curr": 50900,
-     "curr_return": 36.83,
-     "peak_return": 50.0,
-     "hit": false,
-     "base_date": "2026-08-11",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "214320",
-     "name": "이노션",
-     "date": "2026-08-06",
-     "target": 25000,
-     "opinion": "Buy",
-     "base": 19640,
-     "peak": 19820,
-     "curr": 17260,
-     "curr_return": -12.12,
-     "peak_return": 0.92,
-     "hit": false,
-     "base_date": "2026-08-06",
-     "curr_date": "2026-12-07"
-    }
-   ],
-   "rank": 18,
-   "rank_any": 27
+   "rank": 16,
+   "rank_any": 25
   },
   {
    "name": "이주형",
@@ -2068,7 +1812,7 @@
     }
    ],
    "rank": null,
-   "rank_any": 28
+   "rank_any": 26
   },
   {
    "name": "이환욱",
@@ -2150,8 +1894,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 19,
-   "rank_any": 29
+   "rank": 17,
+   "rank_any": 27
   },
   {
    "name": "채운샘",
@@ -2218,8 +1962,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 20,
-   "rank_any": 30
+   "rank": 18,
+   "rank_any": 28
   },
   {
    "name": "이다빈",
@@ -2257,7 +2001,7 @@
     }
    ],
    "rank": null,
-   "rank_any": 31
+   "rank_any": 29
   },
   {
    "name": "박수영",
@@ -2369,8 +2113,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 21,
-   "rank_any": 32
+   "rank": 19,
+   "rank_any": 30
   },
   {
    "name": "강민구",
@@ -2482,8 +2226,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 22,
-   "rank_any": 33
+   "rank": 20,
+   "rank_any": 31
   },
   {
    "name": "장재혁, 김아현",
@@ -2521,7 +2265,7 @@
     }
    ],
    "rank": null,
-   "rank_any": 34
+   "rank_any": 32
   },
   {
    "name": "박종선",
@@ -2633,19 +2377,19 @@
      "curr_date": "2026-12-14"
     }
    ],
-   "rank": 23,
-   "rank_any": 35
+   "rank": 21,
+   "rank_any": 33
   },
   {
    "name": "양승수",
    "broker": "메리츠증권",
-   "report_count": 34,
+   "report_count": 35,
    "hit_count": 6,
-   "hit_rate": 17.6,
-   "avg_curr_return": -13.9,
-   "avg_peak_return": 31.62,
-   "win_rate": 23.5,
-   "score": 26.0,
+   "hit_rate": 17.1,
+   "avg_curr_return": -14.07,
+   "avg_peak_return": 30.94,
+   "win_rate": 22.9,
+   "score": 25.4,
    "best_call": {
     "name": "코리아써키트",
     "code": "007810",
@@ -2655,6 +2399,21 @@
     "target": 90000
    },
    "reports": [
+    {
+     "code": "007810",
+     "name": "코리아써키트",
+     "date": "2026-11-18",
+     "target": 110000,
+     "opinion": "Buy",
+     "base": 94600,
+     "peak": 102000,
+     "curr": 75700,
+     "curr_return": -19.98,
+     "peak_return": 7.82,
+     "hit": false,
+     "base_date": "2026-11-18",
+     "curr_date": "2026-12-18"
+    },
     {
      "code": "420770",
      "name": "기가비스",
@@ -2729,25 +2488,123 @@
      "hit": false,
      "base_date": "2026-11-05",
      "curr_date": "2026-12-07"
+    }
+   ],
+   "rank": 22,
+   "rank_any": 34
+  },
+  {
+   "name": "정경희",
+   "broker": "LS증권",
+   "report_count": 12,
+   "hit_count": 6,
+   "hit_rate": 50.0,
+   "avg_curr_return": -16.94,
+   "avg_peak_return": 8.22,
+   "win_rate": 0.0,
+   "score": 24.9,
+   "best_call": {
+    "name": "SK이노베이션",
+    "code": "096770",
+    "report_date": "2026-08-27",
+    "peak_return": 47.68,
+    "curr_return": -13.12,
+    "target": 126000
+   },
+   "reports": [
+    {
+     "code": "003670",
+     "name": "포스코퓨처엠",
+     "date": "2026-11-04",
+     "target": 140000,
+     "opinion": "Hold",
+     "base": 181300,
+     "peak": 193000,
+     "curr": 174500,
+     "curr_return": -3.75,
+     "peak_return": 6.45,
+     "hit": true,
+     "base_date": "2026-11-04",
+     "curr_date": "2026-12-07"
     },
     {
-     "code": "195870",
-     "name": "해성디에스",
-     "date": "2026-10-30",
-     "target": 70000,
+     "code": "373220",
+     "name": "LG에너지솔루션",
+     "date": "2026-11-04",
+     "target": 290000,
+     "opinion": "Hold",
+     "base": 358000,
+     "peak": 359000,
+     "curr": 304500,
+     "curr_return": -14.94,
+     "peak_return": 0.28,
+     "hit": true,
+     "base_date": "2026-11-04",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "003670",
+     "name": "포스코퓨처엠",
+     "date": "2026-10-21",
+     "target": 153000,
+     "opinion": "Hold",
+     "base": 180700,
+     "peak": 193000,
+     "curr": 174500,
+     "curr_return": -3.43,
+     "peak_return": 6.81,
+     "hit": true,
+     "base_date": "2026-10-21",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "456040",
+     "name": "OCI",
+     "date": "2026-10-19",
+     "target": 109000,
      "opinion": "Buy",
-     "base": 46400,
-     "peak": 52500,
-     "curr": 44850,
-     "curr_return": -3.34,
-     "peak_return": 13.15,
+     "base": 66100,
+     "peak": 66200,
+     "curr": 53900,
+     "curr_return": -18.46,
+     "peak_return": 0.15,
      "hit": false,
-     "base_date": "2026-10-30",
+     "base_date": "2026-10-19",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "051910",
+     "name": "LG화학",
+     "date": "2026-10-19",
+     "target": 287000,
+     "opinion": "Hold",
+     "base": 270000,
+     "peak": 278000,
+     "curr": 225500,
+     "curr_return": -16.48,
+     "peak_return": 2.96,
+     "hit": false,
+     "base_date": "2026-10-19",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "002380",
+     "name": "KCC",
+     "date": "2026-10-16",
+     "target": 548000,
+     "opinion": "Buy",
+     "base": 430000,
+     "peak": 436500,
+     "curr": 411000,
+     "curr_return": -4.42,
+     "peak_return": 1.51,
+     "hit": false,
+     "base_date": "2026-10-16",
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 24,
-   "rank_any": 36
+   "rank": 23,
+   "rank_any": 35
   },
   {
    "name": "한유정",
@@ -2859,8 +2716,8 @@
      "curr_date": "2026-12-14"
     }
    ],
-   "rank": 25,
-   "rank_any": 37
+   "rank": 24,
+   "rank_any": 36
   },
   {
    "name": "조은애",
@@ -2972,8 +2829,8 @@
      "curr_date": "2026-12-14"
     }
    ],
-   "rank": 26,
-   "rank_any": 38
+   "rank": 25,
+   "rank_any": 37
   },
   {
    "name": "선유진",
@@ -3085,8 +2942,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 27,
-   "rank_any": 39
+   "rank": 26,
+   "rank_any": 38
   },
   {
    "name": "고의영, 박정하",
@@ -3198,8 +3055,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 28,
-   "rank_any": 40
+   "rank": 27,
+   "rank_any": 39
   },
   {
    "name": "황지원",
@@ -3311,19 +3168,19 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 29,
-   "rank_any": 41
+   "rank": 28,
+   "rank_any": 40
   },
   {
    "name": "이현지,고수영",
    "broker": "유진투자증권",
-   "report_count": 18,
+   "report_count": 19,
    "hit_count": 3,
-   "hit_rate": 16.7,
-   "avg_curr_return": 4.51,
-   "avg_peak_return": 22.34,
-   "win_rate": 66.7,
-   "score": 22.8,
+   "hit_rate": 15.8,
+   "avg_curr_return": 4.97,
+   "avg_peak_return": 21.92,
+   "win_rate": 68.4,
+   "score": 22.4,
    "best_call": {
     "name": "CJ ENM",
     "code": "035760",
@@ -3333,6 +3190,21 @@
     "target": 48000
    },
    "reports": [
+    {
+     "code": "419530",
+     "name": "SAMG엔터",
+     "date": "2026-11-18",
+     "target": 20000,
+     "opinion": "Buy",
+     "base": 15200,
+     "peak": 17380,
+     "curr": 17210,
+     "curr_return": 13.22,
+     "peak_return": 14.34,
+     "hit": false,
+     "base_date": "2026-11-18",
+     "curr_date": "2026-12-18"
+    },
     {
      "code": "032350",
      "name": "롯데관광개발",
@@ -3407,25 +3279,10 @@
      "hit": false,
      "base_date": "2026-11-05",
      "curr_date": "2026-12-07"
-    },
-    {
-     "code": "214320",
-     "name": "이노션",
-     "date": "2026-11-05",
-     "target": 25000,
-     "opinion": "Buy",
-     "base": 17590,
-     "peak": 17890,
-     "curr": 17260,
-     "curr_return": -1.88,
-     "peak_return": 1.71,
-     "hit": false,
-     "base_date": "2026-11-05",
-     "curr_date": "2026-12-07"
     }
    ],
-   "rank": 30,
-   "rank_any": 42
+   "rank": 29,
+   "rank_any": 41
   },
   {
    "name": "박형우, 정영환",
@@ -3537,8 +3394,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 31,
-   "rank_any": 43
+   "rank": 30,
+   "rank_any": 42
   },
   {
    "name": "정우성",
@@ -3605,8 +3462,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 32,
-   "rank_any": 44
+   "rank": 31,
+   "rank_any": 43
   },
   {
    "name": "이경연,이채리",
@@ -3688,8 +3545,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 33,
-   "rank_any": 45
+   "rank": 32,
+   "rank_any": 44
   },
   {
    "name": "김윤상",
@@ -3801,8 +3658,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 34,
-   "rank_any": 46
+   "rank": 33,
+   "rank_any": 45
   },
   {
    "name": "변용진, 이주원",
@@ -3899,8 +3756,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 35,
-   "rank_any": 47
+   "rank": 34,
+   "rank_any": 46
   },
   {
    "name": "김귀연, 박서영",
@@ -4012,8 +3869,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 36,
-   "rank_any": 48
+   "rank": 35,
+   "rank_any": 47
   },
   {
    "name": "조정현",
@@ -4125,8 +3982,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 37,
-   "rank_any": 49
+   "rank": 36,
+   "rank_any": 48
   },
   {
    "name": "이혜진",
@@ -4238,8 +4095,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 38,
-   "rank_any": 50
+   "rank": 37,
+   "rank_any": 49
   },
   {
    "name": "정재원",
@@ -4348,6 +4205,104 @@
      "peak_return": 12.81,
      "hit": false,
      "base_date": "2026-08-19",
+     "curr_date": "2026-12-07"
+    }
+   ],
+   "rank": 38,
+   "rank_any": 50
+  },
+  {
+   "name": "정이수, 민지윤",
+   "broker": "IBK투자증권",
+   "report_count": 5,
+   "hit_count": 0,
+   "hit_rate": 0.0,
+   "avg_curr_return": 10.86,
+   "avg_peak_return": 20.33,
+   "win_rate": 100.0,
+   "score": 18.7,
+   "best_call": {
+    "name": "온코닉테라퓨틱스",
+    "code": "476060",
+    "report_date": "2026-11-18",
+    "peak_return": 29.92,
+    "curr_return": 21.58,
+    "target": 15000
+   },
+   "reports": [
+    {
+     "code": "476060",
+     "name": "온코닉테라퓨틱스",
+     "date": "2026-11-18",
+     "target": 15000,
+     "opinion": "Buy",
+     "base": 10660,
+     "peak": 13850,
+     "curr": 12960,
+     "curr_return": 21.58,
+     "peak_return": 29.92,
+     "hit": false,
+     "base_date": "2026-11-18",
+     "curr_date": "2026-12-18"
+    },
+    {
+     "code": "086450",
+     "name": "동국제약",
+     "date": "2026-11-17",
+     "target": 30000,
+     "opinion": "Buy",
+     "base": 24550,
+     "peak": 29500,
+     "curr": 27100,
+     "curr_return": 10.39,
+     "peak_return": 20.16,
+     "hit": false,
+     "base_date": "2026-11-17",
+     "curr_date": "2026-12-17"
+    },
+    {
+     "code": "196170",
+     "name": "알테오젠",
+     "date": "2026-11-10",
+     "target": 320000,
+     "opinion": "Buy",
+     "base": 174900,
+     "peak": 199900,
+     "curr": 183600,
+     "curr_return": 4.97,
+     "peak_return": 14.29,
+     "hit": false,
+     "base_date": "2026-11-10",
+     "curr_date": "2026-12-14"
+    },
+    {
+     "code": "326030",
+     "name": "SK바이오팜",
+     "date": "2026-11-06",
+     "target": 145000,
+     "opinion": "Buy",
+     "base": 88800,
+     "peak": 100500,
+     "curr": 92000,
+     "curr_return": 3.6,
+     "peak_return": 13.18,
+     "hit": false,
+     "base_date": "2026-11-06",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "128940",
+     "name": "한미약품",
+     "date": "2026-11-02",
+     "target": 630000,
+     "opinion": "Buy",
+     "base": 421500,
+     "peak": 523000,
+     "curr": 479500,
+     "curr_return": 13.76,
+     "peak_return": 24.08,
+     "hit": false,
+     "base_date": "2026-11-02",
      "curr_date": "2026-12-07"
     }
    ],
@@ -4544,6 +4499,119 @@
    "rank_any": 54
   },
   {
+   "name": "이병근",
+   "broker": "LS증권",
+   "report_count": 24,
+   "hit_count": 4,
+   "hit_rate": 16.7,
+   "avg_curr_return": -2.9,
+   "avg_peak_return": 18.23,
+   "win_rate": 37.5,
+   "score": 17.6,
+   "best_call": {
+    "name": "현대오토에버",
+    "code": "307950",
+    "report_date": "2026-07-30",
+    "peak_return": 61.01,
+    "curr_return": 19.02,
+    "target": 540000
+   },
+   "reports": [
+    {
+     "code": "089860",
+     "name": "롯데렌탈",
+     "date": "2026-11-06",
+     "target": 63000,
+     "opinion": "Buy",
+     "base": 58500,
+     "peak": 58900,
+     "curr": 58200,
+     "curr_return": -0.51,
+     "peak_return": 0.68,
+     "hit": false,
+     "base_date": "2026-11-06",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "307950",
+     "name": "현대오토에버",
+     "date": "2026-11-03",
+     "target": 500000,
+     "opinion": "Buy",
+     "base": 296000,
+     "peak": 436000,
+     "curr": 375500,
+     "curr_return": 26.86,
+     "peak_return": 47.3,
+     "hit": false,
+     "base_date": "2026-11-03",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "011210",
+     "name": "현대위아",
+     "date": "2026-11-03",
+     "target": 67000,
+     "opinion": "Buy",
+     "base": 49850,
+     "peak": 52300,
+     "curr": 51100,
+     "curr_return": 2.51,
+     "peak_return": 4.91,
+     "hit": false,
+     "base_date": "2026-11-03",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "204320",
+     "name": "HL만도",
+     "date": "2026-11-02",
+     "target": 56000,
+     "opinion": "Buy",
+     "base": 34950,
+     "peak": 39250,
+     "curr": 37800,
+     "curr_return": 8.15,
+     "peak_return": 12.3,
+     "hit": false,
+     "base_date": "2026-11-02",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "000270",
+     "name": "기아",
+     "date": "2026-11-02",
+     "target": 155000,
+     "opinion": "Buy",
+     "base": 95700,
+     "peak": 102800,
+     "curr": 100200,
+     "curr_return": 4.7,
+     "peak_return": 7.42,
+     "hit": false,
+     "base_date": "2026-11-02",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "005380",
+     "name": "삼영전자",
+     "date": "2026-10-30",
+     "target": 520000,
+     "opinion": "Buy",
+     "base": 278500,
+     "peak": 308000,
+     "curr": 268000,
+     "curr_return": -3.77,
+     "peak_return": 10.59,
+     "hit": false,
+     "base_date": "2026-10-30",
+     "curr_date": "2026-12-07"
+    }
+   ],
+   "rank": 41,
+   "rank_any": 55
+  },
+  {
    "name": "허선재",
    "broker": "SK증권",
    "report_count": 7,
@@ -4653,8 +4721,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 41,
-   "rank_any": 55
+   "rank": 42,
+   "rank_any": 56
   },
   {
    "name": "이찬영",
@@ -4766,8 +4834,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 42,
-   "rank_any": 56
+   "rank": 43,
+   "rank_any": 57
   },
   {
    "name": "김진형",
@@ -4864,234 +4932,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 43,
-   "rank_any": 57
-  },
-  {
-   "name": "이해니",
-   "broker": "유진투자증권",
-   "report_count": 8,
-   "hit_count": 1,
-   "hit_rate": 12.5,
-   "avg_curr_return": 3.4,
-   "avg_peak_return": 17.16,
-   "win_rate": 62.5,
-   "score": 17.3,
-   "best_call": {
-    "name": "아모레퍼시픽",
-    "code": "090430",
-    "report_date": "2026-07-20",
-    "peak_return": 30.26,
-    "curr_return": 21.4,
-    "target": 150000
-   },
-   "reports": [
-    {
-     "code": "192820",
-     "name": "코스맥스",
-     "date": "2026-11-12",
-     "target": 420000,
-     "opinion": "Buy",
-     "base": 276500,
-     "peak": 358500,
-     "curr": 352000,
-     "curr_return": 27.31,
-     "peak_return": 29.66,
-     "hit": false,
-     "base_date": "2026-11-12",
-     "curr_date": "2026-12-14"
-    },
-    {
-     "code": "023530",
-     "name": "롯데쇼핑",
-     "date": "2026-11-12",
-     "target": 120000,
-     "opinion": "Buy",
-     "base": 78000,
-     "peak": 86300,
-     "curr": 80600,
-     "curr_return": 3.33,
-     "peak_return": 10.64,
-     "hit": false,
-     "base_date": "2026-11-12",
-     "curr_date": "2026-12-14"
-    },
-    {
-     "code": "004170",
-     "name": "신세계",
-     "date": "2026-11-12",
-     "target": 430000,
-     "opinion": "Buy",
-     "base": 240500,
-     "peak": 305500,
-     "curr": 256500,
-     "curr_return": 6.65,
-     "peak_return": 27.03,
-     "hit": false,
-     "base_date": "2026-11-12",
-     "curr_date": "2026-12-14"
-    },
-    {
-     "code": "282330",
-     "name": "BGF리테일",
-     "date": "2026-11-06",
-     "target": 210000,
-     "opinion": "Buy",
-     "base": 143500,
-     "peak": 153800,
-     "curr": 135300,
-     "curr_return": -5.71,
-     "peak_return": 7.18,
-     "hit": false,
-     "base_date": "2026-11-06",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "090430",
-     "name": "아모레퍼시픽",
-     "date": "2026-09-14",
-     "target": 190000,
-     "opinion": "Buy",
-     "base": 144400,
-     "peak": 152800,
-     "curr": 142400,
-     "curr_return": -1.39,
-     "peak_return": 5.82,
-     "hit": false,
-     "base_date": "2026-09-14",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "161890",
-     "name": "한국콜마",
-     "date": "2026-08-13",
-     "target": 170000,
-     "opinion": "Buy",
-     "base": 135200,
-     "peak": 165900,
-     "curr": 136100,
-     "curr_return": 0.67,
-     "peak_return": 22.71,
-     "hit": false,
-     "base_date": "2026-08-13",
-     "curr_date": "2026-12-07"
-    }
-   ],
    "rank": 44,
    "rank_any": 58
-  },
-  {
-   "name": "이병근",
-   "broker": "LS증권",
-   "report_count": 25,
-   "hit_count": 4,
-   "hit_rate": 16.0,
-   "avg_curr_return": -3.48,
-   "avg_peak_return": 17.93,
-   "win_rate": 36.0,
-   "score": 17.2,
-   "best_call": {
-    "name": "현대오토에버",
-    "code": "307950",
-    "report_date": "2026-07-30",
-    "peak_return": 61.01,
-    "curr_return": 19.02,
-    "target": 540000
-   },
-   "reports": [
-    {
-     "code": "089860",
-     "name": "롯데렌탈",
-     "date": "2026-11-06",
-     "target": 63000,
-     "opinion": "Buy",
-     "base": 58500,
-     "peak": 58900,
-     "curr": 58200,
-     "curr_return": -0.51,
-     "peak_return": 0.68,
-     "hit": false,
-     "base_date": "2026-11-06",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "307950",
-     "name": "현대오토에버",
-     "date": "2026-11-03",
-     "target": 500000,
-     "opinion": "Buy",
-     "base": 296000,
-     "peak": 436000,
-     "curr": 375500,
-     "curr_return": 26.86,
-     "peak_return": 47.3,
-     "hit": false,
-     "base_date": "2026-11-03",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "011210",
-     "name": "현대위아",
-     "date": "2026-11-03",
-     "target": 67000,
-     "opinion": "Buy",
-     "base": 49850,
-     "peak": 52300,
-     "curr": 51100,
-     "curr_return": 2.51,
-     "peak_return": 4.91,
-     "hit": false,
-     "base_date": "2026-11-03",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "204320",
-     "name": "HL만도",
-     "date": "2026-11-02",
-     "target": 56000,
-     "opinion": "Buy",
-     "base": 34950,
-     "peak": 39250,
-     "curr": 37800,
-     "curr_return": 8.15,
-     "peak_return": 12.3,
-     "hit": false,
-     "base_date": "2026-11-02",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "000270",
-     "name": "기아",
-     "date": "2026-11-02",
-     "target": 155000,
-     "opinion": "Buy",
-     "base": 95700,
-     "peak": 102800,
-     "curr": 100200,
-     "curr_return": 4.7,
-     "peak_return": 7.42,
-     "hit": false,
-     "base_date": "2026-11-02",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "005380",
-     "name": "삼영전자",
-     "date": "2026-10-30",
-     "target": 520000,
-     "opinion": "Buy",
-     "base": 278500,
-     "peak": 308000,
-     "curr": 268000,
-     "curr_return": -3.77,
-     "peak_return": 10.59,
-     "hit": false,
-     "base_date": "2026-10-30",
-     "curr_date": "2026-12-07"
-    }
-   ],
-   "rank": 45,
-   "rank_any": 59
   },
   {
    "name": "백영찬",
@@ -5143,8 +4985,8 @@
      "curr_date": "2026-12-14"
     }
    ],
-   "rank": 46,
-   "rank_any": 60
+   "rank": 45,
+   "rank_any": 59
   },
   {
    "name": "김진범",
@@ -5256,8 +5098,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 47,
-   "rank_any": 61
+   "rank": 46,
+   "rank_any": 60
   },
   {
    "name": "이다빈",
@@ -5321,6 +5163,119 @@
      "peak_return": 14.28,
      "hit": false,
      "base_date": "2026-11-05",
+     "curr_date": "2026-12-07"
+    }
+   ],
+   "rank": 47,
+   "rank_any": 61
+  },
+  {
+   "name": "정지수,박건영",
+   "broker": "메리츠증권",
+   "report_count": 6,
+   "hit_count": 0,
+   "hit_rate": 0.0,
+   "avg_curr_return": 6.38,
+   "avg_peak_return": 21.27,
+   "win_rate": 50.0,
+   "score": 16.6,
+   "best_call": {
+    "name": "CJ ENM",
+    "code": "035760",
+    "report_date": "2026-08-11",
+    "peak_return": 50.0,
+    "curr_return": 36.83,
+    "target": 62000
+   },
+   "reports": [
+    {
+     "code": "032640",
+     "name": "LG유플러스",
+     "date": "2026-10-12",
+     "target": 18000,
+     "opinion": "Buy",
+     "base": 14470,
+     "peak": 16990,
+     "curr": 15760,
+     "curr_return": 8.91,
+     "peak_return": 17.42,
+     "hit": false,
+     "base_date": "2026-10-12",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "030200",
+     "name": "KT",
+     "date": "2026-10-12",
+     "target": 74000,
+     "opinion": "Buy",
+     "base": 49600,
+     "peak": 53900,
+     "curr": 45350,
+     "curr_return": -8.57,
+     "peak_return": 8.67,
+     "hit": false,
+     "base_date": "2026-10-12",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "017670",
+     "name": "SK텔레콤",
+     "date": "2026-10-12",
+     "target": 115000,
+     "opinion": "Buy",
+     "base": 79300,
+     "peak": 86200,
+     "curr": 72600,
+     "curr_return": -8.45,
+     "peak_return": 8.7,
+     "hit": false,
+     "base_date": "2026-10-12",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "253450",
+     "name": "스튜디오드래곤",
+     "date": "2026-08-11",
+     "target": 43000,
+     "opinion": "Buy",
+     "base": 25400,
+     "peak": 36050,
+     "curr": 30900,
+     "curr_return": 21.65,
+     "peak_return": 41.93,
+     "hit": false,
+     "base_date": "2026-08-11",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "035760",
+     "name": "CJ ENM",
+     "date": "2026-08-11",
+     "target": 62000,
+     "opinion": "Buy",
+     "base": 37200,
+     "peak": 55800,
+     "curr": 50900,
+     "curr_return": 36.83,
+     "peak_return": 50.0,
+     "hit": false,
+     "base_date": "2026-08-11",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "214320",
+     "name": "이노션",
+     "date": "2026-08-06",
+     "target": 25000,
+     "opinion": "Buy",
+     "base": 19640,
+     "peak": 19820,
+     "curr": 17260,
+     "curr_return": -12.12,
+     "peak_return": 0.92,
+     "hit": false,
+     "base_date": "2026-08-06",
      "curr_date": "2026-12-07"
     }
    ],
@@ -5441,119 +5396,6 @@
    "rank_any": 63
   },
   {
-   "name": "류태환",
-   "broker": "유진투자증권",
-   "report_count": 12,
-   "hit_count": 0,
-   "hit_rate": 0.0,
-   "avg_curr_return": -1.92,
-   "avg_peak_return": 27.22,
-   "win_rate": 33.3,
-   "score": 16.3,
-   "best_call": {
-    "name": "현대건설",
-    "code": "000720",
-    "report_date": "2026-07-20",
-    "peak_return": 56.04,
-    "curr_return": -10.33,
-    "target": 178000
-   },
-   "reports": [
-    {
-     "code": "006730",
-     "name": "서부T&D",
-     "date": "2026-11-17",
-     "target": 19000,
-     "opinion": "Buy",
-     "base": 9340,
-     "peak": 10450,
-     "curr": 9240,
-     "curr_return": -1.07,
-     "peak_return": 11.88,
-     "hit": false,
-     "base_date": "2026-11-17",
-     "curr_date": "2026-12-17"
-    },
-    {
-     "code": "047040",
-     "name": "대우건설",
-     "date": "2026-10-28",
-     "target": 19000,
-     "opinion": "Buy",
-     "base": 14210,
-     "peak": 14870,
-     "curr": 11710,
-     "curr_return": -17.59,
-     "peak_return": 4.64,
-     "hit": false,
-     "base_date": "2026-10-28",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "028050",
-     "name": "삼성E&A",
-     "date": "2026-10-23",
-     "target": 82000,
-     "opinion": "Buy",
-     "base": 59100,
-     "peak": 70300,
-     "curr": 67700,
-     "curr_return": 14.55,
-     "peak_return": 18.95,
-     "hit": false,
-     "base_date": "2026-10-23",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "006730",
-     "name": "서부T&D",
-     "date": "2026-10-15",
-     "target": 19000,
-     "opinion": "Buy",
-     "base": 11730,
-     "peak": 13100,
-     "curr": 9450,
-     "curr_return": -19.44,
-     "peak_return": 11.68,
-     "hit": false,
-     "base_date": "2026-10-15",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "375500",
-     "name": "DL이앤씨",
-     "date": "2026-09-14",
-     "target": 121000,
-     "opinion": "Buy",
-     "base": 83700,
-     "peak": 90600,
-     "curr": 49250,
-     "curr_return": -41.16,
-     "peak_return": 8.24,
-     "hit": false,
-     "base_date": "2026-09-14",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "006360",
-     "name": "GS건설",
-     "date": "2026-08-13",
-     "target": 48000,
-     "opinion": "Buy",
-     "base": 35700,
-     "peak": 39350,
-     "curr": 32650,
-     "curr_return": -8.54,
-     "peak_return": 10.22,
-     "hit": false,
-     "base_date": "2026-08-13",
-     "curr_date": "2026-12-07"
-    }
-   ],
-   "rank": 50,
-   "rank_any": 64
-  },
-  {
    "name": "김민영",
    "broker": "메리츠증권",
    "report_count": 3,
@@ -5618,8 +5460,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 51,
-   "rank_any": 65
+   "rank": 50,
+   "rank_any": 64
   },
   {
    "name": "송지연",
@@ -5731,8 +5573,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 52,
-   "rank_any": 66
+   "rank": 51,
+   "rank_any": 65
   },
   {
    "name": "나민식, 고서영",
@@ -5844,8 +5686,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 53,
-   "rank_any": 67
+   "rank": 52,
+   "rank_any": 66
   },
   {
    "name": "김태현",
@@ -5957,8 +5799,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 54,
-   "rank_any": 68
+   "rank": 53,
+   "rank_any": 67
   },
   {
    "name": "김세련",
@@ -6070,91 +5912,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 55,
-   "rank_any": 69
-  },
-  {
-   "name": "정이수, 민지윤",
-   "broker": "IBK투자증권",
-   "report_count": 4,
-   "hit_count": 0,
-   "hit_rate": 0.0,
-   "avg_curr_return": 8.18,
-   "avg_peak_return": 17.93,
-   "win_rate": 100.0,
-   "score": 15.7,
-   "best_call": {
-    "name": "한미약품",
-    "code": "128940",
-    "report_date": "2026-11-02",
-    "peak_return": 24.08,
-    "curr_return": 13.76,
-    "target": 630000
-   },
-   "reports": [
-    {
-     "code": "086450",
-     "name": "동국제약",
-     "date": "2026-11-17",
-     "target": 30000,
-     "opinion": "Buy",
-     "base": 24550,
-     "peak": 29500,
-     "curr": 27100,
-     "curr_return": 10.39,
-     "peak_return": 20.16,
-     "hit": false,
-     "base_date": "2026-11-17",
-     "curr_date": "2026-12-17"
-    },
-    {
-     "code": "196170",
-     "name": "알테오젠",
-     "date": "2026-11-10",
-     "target": 320000,
-     "opinion": "Buy",
-     "base": 174900,
-     "peak": 199900,
-     "curr": 183600,
-     "curr_return": 4.97,
-     "peak_return": 14.29,
-     "hit": false,
-     "base_date": "2026-11-10",
-     "curr_date": "2026-12-14"
-    },
-    {
-     "code": "326030",
-     "name": "SK바이오팜",
-     "date": "2026-11-06",
-     "target": 145000,
-     "opinion": "Buy",
-     "base": 88800,
-     "peak": 100500,
-     "curr": 92000,
-     "curr_return": 3.6,
-     "peak_return": 13.18,
-     "hit": false,
-     "base_date": "2026-11-06",
-     "curr_date": "2026-12-07"
-    },
-    {
-     "code": "128940",
-     "name": "한미약품",
-     "date": "2026-11-02",
-     "target": 630000,
-     "opinion": "Buy",
-     "base": 421500,
-     "peak": 523000,
-     "curr": 479500,
-     "curr_return": 13.76,
-     "peak_return": 24.08,
-     "hit": false,
-     "base_date": "2026-11-02",
-     "curr_date": "2026-12-07"
-    }
-   ],
-   "rank": 56,
-   "rank_any": 70
+   "rank": 54,
+   "rank_any": 68
   },
   {
    "name": "김준영,김현비",
@@ -6266,8 +6025,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 57,
-   "rank_any": 71
+   "rank": 55,
+   "rank_any": 69
   },
   {
    "name": "하현수",
@@ -6379,8 +6138,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 58,
-   "rank_any": 72
+   "rank": 56,
+   "rank_any": 70
   },
   {
    "name": "이선경",
@@ -6492,8 +6251,8 @@
      "curr_date": "2026-12-07"
     }
    ],
-   "rank": 59,
-   "rank_any": 73
+   "rank": 57,
+   "rank_any": 71
   },
   {
    "name": "김소혜,김나우",
@@ -6605,6 +6364,232 @@
      "curr_date": "2026-12-07"
     }
    ],
+   "rank": 58,
+   "rank_any": 72
+  },
+  {
+   "name": "이서연",
+   "broker": "상상인증권",
+   "report_count": 19,
+   "hit_count": 2,
+   "hit_rate": 10.5,
+   "avg_curr_return": -0.09,
+   "avg_peak_return": 18.28,
+   "win_rate": 52.6,
+   "score": 15.2,
+   "best_call": {
+    "name": "LIG디펜스앤에어로스페이스",
+    "code": "079550",
+    "report_date": "2026-11-09",
+    "peak_return": 70.43,
+    "curr_return": 43.76,
+    "target": 600000
+   },
+   "reports": [
+    {
+     "code": "000120",
+     "name": "CJ대한통운",
+     "date": "2026-11-11",
+     "target": 110000,
+     "opinion": "Buy",
+     "base": 66900,
+     "peak": 75800,
+     "curr": 73900,
+     "curr_return": 10.46,
+     "peak_return": 13.3,
+     "hit": false,
+     "base_date": "2026-11-11",
+     "curr_date": "2026-12-14"
+    },
+    {
+     "code": "079550",
+     "name": "LIG디펜스앤에어로스페이스",
+     "date": "2026-11-09",
+     "target": 600000,
+     "opinion": "Buy",
+     "base": 292500,
+     "peak": 498500,
+     "curr": 420500,
+     "curr_return": 43.76,
+     "peak_return": 70.43,
+     "hit": false,
+     "base_date": "2026-11-09",
+     "curr_date": "2026-12-14"
+    },
+    {
+     "code": "047810",
+     "name": "한국항공우주",
+     "date": "2026-11-04",
+     "target": 160000,
+     "opinion": "Buy",
+     "base": 109000,
+     "peak": 115700,
+     "curr": 109100,
+     "curr_return": 0.09,
+     "peak_return": 6.15,
+     "hit": false,
+     "base_date": "2026-11-04",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "011200",
+     "name": "HMM",
+     "date": "2026-10-29",
+     "target": 26000,
+     "opinion": "Buy",
+     "base": 22500,
+     "peak": 24700,
+     "curr": 24650,
+     "curr_return": 9.56,
+     "peak_return": 9.78,
+     "hit": false,
+     "base_date": "2026-10-29",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "071970",
+     "name": "HD현대마린엔진",
+     "date": "2026-10-29",
+     "target": 70000,
+     "opinion": "Buy",
+     "base": 36450,
+     "peak": 42150,
+     "curr": 38150,
+     "curr_return": 4.66,
+     "peak_return": 15.64,
+     "hit": false,
+     "base_date": "2026-10-29",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "272210",
+     "name": "한화시스템",
+     "date": "2026-10-28",
+     "target": 90000,
+     "opinion": "Buy",
+     "base": 66500,
+     "peak": 70900,
+     "curr": 64000,
+     "curr_return": -3.76,
+     "peak_return": 6.62,
+     "hit": false,
+     "base_date": "2026-10-28",
+     "curr_date": "2026-12-07"
+    }
+   ],
+   "rank": 59,
+   "rank_any": 73
+  },
+  {
+   "name": "조아해,공건희",
+   "broker": "메리츠증권",
+   "report_count": 7,
+   "hit_count": 1,
+   "hit_rate": 14.3,
+   "avg_curr_return": -6.92,
+   "avg_peak_return": 15.79,
+   "win_rate": 28.6,
+   "score": 15.2,
+   "best_call": {
+    "name": "한화생명",
+    "code": "088350",
+    "report_date": "2026-08-13",
+    "peak_return": 30.22,
+    "curr_return": -22.27,
+    "target": 6200
+   },
+   "reports": [
+    {
+     "code": "016360",
+     "name": "삼성증권",
+     "date": "2026-11-13",
+     "target": 110000,
+     "opinion": "Buy",
+     "base": 74500,
+     "peak": 85300,
+     "curr": 79100,
+     "curr_return": 6.17,
+     "peak_return": 14.5,
+     "hit": false,
+     "base_date": "2026-11-13",
+     "curr_date": "2026-12-14"
+    },
+    {
+     "code": "032830",
+     "name": "삼성생명",
+     "date": "2026-11-13",
+     "target": 370000,
+     "opinion": "Buy",
+     "base": 253500,
+     "peak": 288500,
+     "curr": 257500,
+     "curr_return": 1.58,
+     "peak_return": 13.81,
+     "hit": false,
+     "base_date": "2026-11-13",
+     "curr_date": "2026-12-14"
+    },
+    {
+     "code": "005830",
+     "name": "DB손해보험",
+     "date": "2026-11-13",
+     "target": 240000,
+     "opinion": "Buy",
+     "base": 163500,
+     "peak": 176600,
+     "curr": 158500,
+     "curr_return": -3.06,
+     "peak_return": 8.01,
+     "hit": false,
+     "base_date": "2026-11-13",
+     "curr_date": "2026-12-14"
+    },
+    {
+     "code": "005830",
+     "name": "DB손해보험",
+     "date": "2026-08-14",
+     "target": 220000,
+     "opinion": "Buy",
+     "base": 176800,
+     "peak": 208000,
+     "curr": 171500,
+     "curr_return": -3.0,
+     "peak_return": 17.65,
+     "hit": false,
+     "base_date": "2026-08-14",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "088350",
+     "name": "한화생명",
+     "date": "2026-08-13",
+     "target": 6200,
+     "opinion": "Buy",
+     "base": 5030,
+     "peak": 6550,
+     "curr": 3910,
+     "curr_return": -22.27,
+     "peak_return": 30.22,
+     "hit": true,
+     "base_date": "2026-08-13",
+     "curr_date": "2026-12-07"
+    },
+    {
+     "code": "175330",
+     "name": "JB금융지주",
+     "date": "2026-07-24",
+     "target": 41500,
+     "opinion": "Buy",
+     "base": 26900,
+     "peak": 33100,
+     "curr": 23750,
+     "curr_return": -11.71,
+     "peak_return": 23.05,
+     "hit": false,
+     "base_date": "2026-07-24",
+     "curr_date": "2026-12-07"
+    }
+   ],
    "rank": 60,
    "rank_any": 74
   },
@@ -6644,19 +6629,19 @@
     }
    ],
    "rank": null,
-   "rank_any": 95
+   "rank_any": 93
   }
  ],
- "analysts_digest": "1ad8a1e486432b3a",
+ "analysts_digest": "f54387ae81fe1374",
  "fetch": {
   "skipped": true,
   "note": "--refresh 없이 DB 에 있는 리포트만 사용"
  },
  "eval": {
   "ok": true,
-  "evaluated": 28,
+  "evaluated": 5,
   "pending": 0,
-  "rounds": 2,
-  "seconds": 3.0
+  "rounds": 1,
+  "seconds": 1.3
  }
 }
