@@ -1,7 +1,7 @@
 {
  "kind": "community-insights",
  "schema": 1,
- "generated_at": "2026-12-23 18:16:18",
+ "generated_at": "2026-12-24 18:15:42",
  "source": "Market Intelligence 미니앱 community_posts(예약 수집·수동 수집 카드)",
  "source_note": "국내 투자 커뮤니티(에펨코리아·디시·뽐뿌 등) 선별 글 + 교차검증된 수급·이벤트 맥락 + 당일 테마별 특징주 카드. verdict 는 교차검증 결과(사실 확인됨 / 일부 다름 / 미검증)이며, 카드의 종목·재료는 원글 주장입니다.",
  "counts": {
